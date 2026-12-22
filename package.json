@@ -1,6 +1,6 @@
 {
     "name": "rsc-maat",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "description": "Educational Digital Signature Laboratory",
     "main": "main.js",
     "scripts": {
@@ -36,12 +36,14 @@
             "target": [
                 "deb"
             ],
-            "category": "Education",
+            "category": "Utility",
             "icon": "assets/icons",
-            "artifactName": "rsc-maat_${version}_amd64.${ext}"
+            "artifactName": "rsc-maat_${version}_amd64.${ext}",
+            "syncDesktopName": true
         },
         "deb": {
             "maintainer": "Eddy Infante"
         }
-    }
+    },
+    "desktopName": "rsc-maat.desktop"
 }
