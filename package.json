@@ -1,6 +1,6 @@
 {
     "name": "rsc-maat",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Educational Digital Signature Laboratory",
     "main": "main.js",
     "scripts": {
@@ -37,7 +37,7 @@
                 "deb"
             ],
             "category": "Education",
-            "icon": "assets/maat-avatar.png",
+            "icon": "assets/icons",
             "artifactName": "rsc-maat_${version}_amd64.${ext}"
         },
         "deb": {
