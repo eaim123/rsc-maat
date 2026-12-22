@@ -1,6 +1,6 @@
 {
     "name": "rsc-maat",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Educational Digital Signature Laboratory",
     "main": "main.js",
     "scripts": {
@@ -29,14 +29,15 @@
             "main.js",
             "index.html",
             "assets/maat.png",
-            "package.json"
+            "package.json",
+            "assets/maat-avatar.png"
         ],
         "linux": {
             "target": [
                 "deb"
             ],
             "category": "Education",
-            "icon": "assets/maat.png",
+            "icon": "assets/maat-avatar.png",
             "artifactName": "rsc-maat_${version}_amd64.${ext}"
         },
         "deb": {
