@@ -1,0 +1,46 @@
+{
+    "name": "rsc-maat",
+    "version": "0.1.0",
+    "description": "Educational Digital Signature Laboratory",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "dist": "electron-builder --linux deb --x64"
+    },
+    "keywords": [],
+    "type": "commonjs",
+    "devDependencies": {
+        "electron": "^45.8.2",
+        "electron-builder": "^26.18.0"
+    },
+    "productName": "RSC Ma'at",
+    "author": {
+        "name": "Eddy Infante"
+    },
+    "homepage": "https://eaim123.github.io/",
+    "build": {
+        "appId": "org.rsc.maat",
+        "executableName": "rsc-maat",
+        "asar": true,
+        "directories": {
+            "output": "dist-electron"
+        },
+        "files": [
+            "main.js",
+            "index.html",
+            "assets/maat.png",
+            "package.json"
+        ],
+        "linux": {
+            "target": [
+                "deb"
+            ],
+            "category": "Education",
+            "icon": "assets/maat.png",
+            "artifactName": "rsc-maat_${version}_amd64.${ext}"
+        },
+        "deb": {
+            "maintainer": "Eddy Infante"
+        }
+    }
+}
